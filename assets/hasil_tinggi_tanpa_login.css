@@ -177,6 +177,7 @@ body {
 /* Styling untuk Teks Disclaimer di Bawah Kotak Hasil */
 .disclaimer-text-result {
     margin-top: 30px;
+    margin-bottom: 50px !important;
     padding: -10px;
     font-size: 10px;
     color: #6c757d; 
