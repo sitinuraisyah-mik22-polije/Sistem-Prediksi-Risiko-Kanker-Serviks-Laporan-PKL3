@@ -1,0 +1,375 @@
+/* Styling dasar untuk semua elemen, mereset padding dan margin */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #EDF8F5;
+    color: #333;
+}
+
+/* Tombol "Kembali" di pojok kiri atas */
+.back-link {
+    color: #006666;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 0.2s ease;
+    position: absolute;
+    top: 30px;
+    left: 20px;
+}
+
+.back-link:hover {
+    color: #004d4d;
+}
+
+/* --- PASTIKAN SEMUA DEFINISI CSS DI BAWAH INI ADA DI STYLESHEET ANDA --- */
+
+/* Wadah untuk logo dan judul formulir */
+.header-tanpa-login-new {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-top: 50px;
+    margin-bottom: 0px; /* Diatur ulang agar diatur oleh .hasil-title */
+}
+
+/* Wadah logo di tengah */
+.logo-container {
+    margin-top: 0; /* Diatur di .logo-form-main */
+    margin-bottom: 0; /* Diatur di .logo-form-main */
+}
+
+/* 1. Gambar Simbol (.logo-form-main) - Gunakan nilai yang Anda tetapkan */
+.logo-form-main {
+    width: 110px !important; 
+    height: auto;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: -40px; /* Tarik gambar ke atas */
+    margin-bottom: -5px; /* Tarik teks ke atas */
+}
+
+/* 2. Teks Utama SISKA (.text-form-main) - Gunakan nilai yang Anda tetapkan */
+.text-form-main {
+    font-family: 'Inter', sans-serif; 
+    font-size: 30px; 
+    font-weight: 700;
+    color: #006666;
+    margin: 0 0 5px 0;
+    text-align: center;
+}
+
+/* 3. Tagline (.text-form-tagline) - Gunakan nilai yang Anda tetapkan */
+.text-form-tagline {
+    font-family: 'Inter', sans-serif;
+    font-size: 10px; 
+    font-weight: 700; 
+    color: #006666;
+    /* Gabungan margin atas dan bawah */
+    margin: -5px 0 20px 0; /* Mengganti margin-bottom: -5px; lama */
+    text-align: center;
+    line-height: 1.4;
+}
+
+/* Gaya untuk Judul Halaman Hasil (Untuk memisahkan konten) */
+.hasil-title {
+    font-family: 'Inter', sans-serif;
+    font-size: 1.5em; 
+    font-weight: 700;
+    color: #006666;
+    text-align: center;
+    margin-top: 10px; 
+    margin-bottom: 25px; 
+}
+
+/* Judul utama hasil prediksi */
+.result-title {
+    color: #92A337;
+    font-size: 40px;
+    font-weight: 600;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* Kotak hasil prediksi (kotak putih) */
+.result-box {
+    background-color: #ffffff;
+    padding: 20px 50px 50px 50px;
+    border-radius: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    max-width: 1000px;
+    margin: 10px auto;
+    text-align: center;
+}
+
+/* Wadah untuk ikon hasil */
+.result-icon-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+    margin-top: -15px;
+}
+
+/* Ukuran ikon */
+.result-icon {
+    width: 130px;
+    height: 130px;
+}
+
+/* Label prediksi untuk risiko rendah */
+.prediction-label-low {
+    font-size: 25px;
+    font-weight: 700;
+    color: #83682A; /* Kuning Kecoklatan/Emas */
+    margin-bottom: 15px; 
+    margin-top: -20px; 
+}
+
+/* Kotak saran untuk risiko rendah (background yang lembut) */
+.advice-box-low {
+    background-color: #FFFDE7; /* Kuning Sangat Pucat */
+    color: #000000;
+    padding: 30px 40px; 
+    border-radius: 15px;
+    border: 1px solid #FFECB3; /* Border yang lembut */
+    margin: 20px auto;
+    max-width: 1000px;
+    text-align: left;
+    line-height: 1.5;
+}
+
+/* Judul Aksi Penting (Tindakan Lanjutan Medis) */
+.action-title-low {
+    font-weight: 700;
+    color: #83682A; /* Warna cokelat yang lebih kuat agar menonjol dari background */
+    margin-top: 20px;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #FFECB3;
+    padding-bottom: 5px;
+    display: block; /* Dibuat block agar selalu penuh dan rata tengah */
+}
+
+/* Teks saran umum */
+.advice-text {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* KELAS BARU: Untuk kalimat "Kecepatan Anda..." yang rata tengah */
+.advice-text.closing-note-center {
+    font-size: 13PX;
+    border-top: 1px dashed #DDD; /* Garis pemisah seperti pada hasil tinggi */
+    padding-top: 15px;
+    margin-top: 20px;
+    text-align: center; /* Rata tengah */
+}
+
+/* **KELAS UNTUK MASA DEPAN SEHAT (CLOSING-EMPHASIS)** */
+.closing-emphasis {
+    text-align: center;
+    font-weight: 800; 
+    font-size: 18px; 
+    color: #83682A; /* Warna cokelat yang kuat */
+    margin-top: 15px; /* Jarak yang lebih kecil dari baris di atasnya */
+    margin-bottom: 5px;
+}
+
+/* Styling untuk Teks Disclaimer di Bawah Kotak Hasil */
+.disclaimer-text-result {
+    margin-top: 30px;
+    margin-bottom: 30px !important;
+    padding: -10px;
+    font-size: 10px;
+    color: #6c757d; 
+    text-align: center;
+    border-top: 1px solid #eee; 
+    padding-top: 15px;
+    line-height: 1.5;
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Styling untuk bagian promo daftar akun */
+.register-promo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 50px;
+}
+
+.register-promo p {
+    font-size: 16px;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.register-button {
+    background-color: #006666;
+    color: #ffffff;
+    padding: 12px 24px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background-color 0.2s ease;
+}
+
+.register-button:hover {
+    background-color: #004d4d;
+}
+
+/* Teks saran */
+.advice-text {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.advice-box-low a {
+    color: #83682A; /* Warna default */
+    text-decoration: none;
+    transition: color 0.3s ease; /* Transisi agar perubahan warna halus */
+}
+
+.advice-box-low a:hover {
+    color: #92A337; /* Warna saat kursor diarahkan ke tautan */
+    text-decoration: underline; /* Munculkan garis bawah saat kursor diarahkan */
+}
+
+/* ================================================= */
+/* === MEDIA QUERIES UNTUK TAMPILAN PONSEL (max-width: 650px) === */
+/* === KHUSUS HALAMAN HASIL PREDIKSI TANPA LOGIN (FINAL HEADER V2) === */
+/* ================================================= */
+
+@media (max-width: 650px) {
+    
+    /* 0. PADDING TEPI */
+    html body {
+        padding-left: 20px !important;
+        padding-right: 20px !important;
+    }
+    body {
+        /* Tidak ada header fixed, padding-top diatur oleh margin di .header-tanpa-login-new */
+        padding-top: 15px !important; 
+    }
+    
+    /* 1. PERBAIKAN HEADER TANPA LOGIN (PERSIS DENGAN KODE FORMULIR) */
+    
+    .back-link {
+        top: 15px !important; /* Posisikan tombol Kembali lebih ke atas */
+        left: 10px !important;
+        font-size: 12px !important;
+    }
+    
+    .header-tanpa-login-new {
+        /* Mengambil margin persis dari Form */
+        margin-top: 30px !important; 
+        margin-bottom: 10px !important; 
+        padding-top: 0 !important; /* Dihilangkan karena sudah ada padding-top di body */
+    }
+
+    .logo-form-main {
+        /* LOGO DIKECILKAN */
+        width: 80px !important; 
+        margin-top: -20px !important; 
+        margin-bottom: 5px;
+    }
+
+    .text-form-main {
+        /* TEKS SISKA DIKECILKAN */
+        font-size: 24px !important; 
+        margin-bottom: 2px !important;
+    }
+
+    .text-form-tagline {
+        /* TAGLINE DIKECILKAN */
+        font-size: 9px !important; 
+        margin-bottom: 15px !important; 
+    }
+
+    /* 2. PERBAIKAN JUDUL HALAMAN HASIL (Tidak ada .detection-title di halaman Hasil) */
+    
+    .hasil-title {
+        font-size: 20px !important; 
+        margin-top: 5px !important; 
+        margin-bottom: 20px !important; 
+    }
+    
+    .result-title {
+        font-size: 28px !important; 
+        margin-top: 10px !important;
+        margin-bottom: 15px !important;
+    }
+
+    /* 3. PERBAIKAN KOTAK HASIL (RESULT BOX) */
+    .result-box {
+        padding: 15px 15px 30px 15px !important; 
+        margin: 0 auto 20px auto !important;
+        border-radius: 15px !important;
+    }
+
+    .result-icon {
+        width: 100px !important; 
+        height: 100px !important;
+    }
+    
+    .result-icon-container {
+        margin-bottom: 10px !important;
+        margin-top: -10px !important;
+    }
+
+    .prediction-label-low {
+        font-size: 20px !important; 
+        margin-bottom: 10px !important; 
+        margin-top: -10px !important; 
+    }
+
+    /* 4. PERBAIKAN KOTAK SARAN (ADVICE BOX) */
+    .advice-box-low {
+        padding: 15px !important; 
+        margin: 15px auto !important;
+    }
+    
+    .action-title-low {
+        font-size: 16px !important; 
+        margin-top: 15px !important;
+        margin-bottom: 10px !important;
+    }
+    
+.advice-text, .advice-textt {
+    font-size: 12px !important; 
+    line-height: 1.5 !important;
+    text-align: justify;
+}
+
+.advice-text.closing-note-center {
+    font-size: 10px !important;
+    padding-top: 10px !important;
+    margin-top: 15px !important;
+    text-align: center;
+}
+
+.closing-emphasis {
+    font-size: 14px !important;
+    margin-top: 20px !important;
+    margin-top: 20px !important;
+    text-align: center;
+}
+
+.disclaimer-text-result {
+    margin-top: 15px !important;
+    margin-bottom: 20px !important;
+    font-size: 7px !important;
+    padding-top: 10px !important;
+    text-align: center;
+}
+}

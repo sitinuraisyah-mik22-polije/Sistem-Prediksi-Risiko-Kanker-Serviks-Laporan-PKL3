@@ -1,0 +1,126 @@
+/* Gaya untuk header logo Kemenkes di pojok kiri atas */
+.logo-header {
+    position: absolute;
+    top: 30px;
+    left: 30px;
+}
+
+.logo-top-small {
+    width: 100px !important;
+    height: auto;
+    display: block;
+}
+
+/* Gaya untuk seluruh halaman login */
+body.login {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background-color: #EDF8F5;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; /* Mengatur konten agar rata atas */
+    min-height: 100vh;
+    position: relative;
+    padding-top: 20px; /* Jarak dari atas halaman diubah menjadi lebih kecil */
+    padding-bottom: 50px; /* Jarak dari bawah halaman */
+}
+
+.login-container {
+    text-align: center;
+    width: 100%;
+    max-width: 400px;
+    margin-top: 0;
+}
+
+/* Gaya untuk logo SISKA (logoku.png) di halaman login */
+.logo-siska-login {
+    width: 90px !important;
+    height: auto;
+    margin-bottom: -1px; /* Kurangi margin agar lebih dekat ke teks */
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    
+}
+
+/* Gaya untuk Teks Utama: SISKA */
+.login-text-main {
+    font-family: 'Inter', sans-serif; 
+    font-size: 25px; /* Sedikit lebih kecil dari halaman landing */
+    font-weight: 700;
+    color: #006666;
+    margin: 0 0 5px 0;
+    text-align: center;
+}
+
+.login-text-tagline {
+    font-family: 'Inter', sans-serif;
+    font-size: 10px; /* Ukuran yang sesuai untuk halaman login */
+    font-weight: 700;
+    color: #006666; /* Warna standar atau #00796B */
+    margin: 0 0 30px 0; /* Tambahkan margin bawah yang besar untuk memisahkan dari form */
+    text-align: center;
+    line-height: 1.4; /* Jarak antar baris */
+    margin-top: -5px;
+}
+
+.login-title {
+    color: #92A337;
+    font-weight: 700;
+    font-size: 35px;
+    margin-bottom: 13px;
+}
+
+.login-box {
+    background-color: #fff;
+    padding: 30px 25px;
+    border-radius: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: left;
+}
+
+.login-box form {
+    display: flex;
+    flex-direction: column;
+}
+
+.login-box label {
+    color: #000000;
+    font-weight: 400;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.login-box input {
+    background-color: #EFEFEF;
+    border: none;
+    border-radius: 15px; /* Perbaikan: Mengatur radius menjadi 15px */
+    padding: 12px;
+    margin-bottom: 15px;
+    font-size: 12px;
+    color: #586351;
+    font-weight: 400;
+    outline: none;
+}
+
+.login-box input::placeholder {
+    color: #586351;
+    font-size: 12px;
+}
+
+.btn-login {
+    background-color: #006666;
+    color: #ffffff;
+    padding: 12px;
+    font-size: 16px;
+    font-weight: 700;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.btn-login:hover {
+    background-color: #006666;
+}

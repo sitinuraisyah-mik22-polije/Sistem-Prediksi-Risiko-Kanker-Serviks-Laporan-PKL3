@@ -1,0 +1,259 @@
+/* ======================================================= */
+/* ASSETS/DATA_PREDIKSI.CSS - FINAL RESOLUTION: JARAK & FONT */
+/* ======================================================= */
+
+/* --- 1. Spesifikasi Dasar & Font --- */
+* {
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #EDF8F5;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+/* --- 2. Header Utama & Filter Form Styling (TIDAK BERUBAH) --- */
+.header-main {
+    background-color: #EDF8F5;
+    padding: 15px 30px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-left-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 200px;
+}
+
+.header-title {
+    flex-grow: 1;
+    text-align: center;
+}
+
+.header-title h2 {
+    margin: 0;
+    font-weight: 700;
+    color: #006666;
+    font-size: 28px;
+}
+
+.kemenkes-logo {
+    height: 35px;
+    width: auto;
+}
+
+.app-logo-header {
+    height: 50px;
+    width: auto;
+}
+
+.header-right {
+    width: 150px;
+    text-align: right;
+}
+
+/* Tombol Keluar */
+.btn {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.3s;
+    font-family: 'Inter', sans-serif;
+}
+.btn-logout {
+    background-color: #92A337;
+    color: white;
+    font-size: 14px;
+}
+.btn-logout:hover {
+    background-color: #7B882E;
+}
+
+.content-wrapper {
+    padding: 40px 20px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.filter-form {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    max-width: fit-content;
+    margin-bottom: 25px;
+}
+.filter-form input[type="date"] {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-family: 'Inter', sans-serif;
+}
+.btn-primary, .btn-export {
+    background-color: #006666; 
+    color: white;
+    padding: 10px 15px;
+}
+
+
+/* Dalam file assets/data_prediksi.css */
+
+/* Hapus padding dari .table-wrapper agar tidak ada dua padding */
+.table-wrapper {
+    overflow-x: auto;
+    border-radius: 15px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    background-color: white;
+    width: 100%;
+    /* GANTI padding: 25px; DENGAN 
+       padding: 25px 0 25px 25px; */
+    padding: 25px 0 25px 25px; /* Hilangkan padding kanan dari wrapper */
+}
+
+#prediction-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    /* Tambahkan padding kanan 25px pada tabel */
+    padding-right: 25px; 
+    /* Sesuaikan min-width untuk mengakomodasi padding jika perlu */
+    min-width: 1525px; /* 1500px (lama) + 25px (padding kanan) */
+}
+
+#prediction-table th {
+    /* FONT HEADER: 13px */
+    font-size: 13px; 
+    background-color: #DEDEDE;
+    color: #000000;
+    padding: 12px 10px;
+    text-align: center;
+    font-weight: 600;
+    white-space: nowrap;
+    border-right: 1px solid #AAAAAA;
+    border-bottom: 1px solid #AAAAAA;
+}
+
+#prediction-table td {
+    /* FONT ISI TABEL (Data): 13px */
+    font-size: 13px;
+    padding: 10px 10px;
+    white-space: nowrap;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+    border-right: 1px solid #ddd;
+}
+
+/* PERUBAHAN UTAMA UNTUK JARAK PANAH SORT */
+#prediction-table thead th {
+    /* Ditingkatkan menjadi 40px untuk jarak yang lebih jauh */
+    padding-right: 40px !important; 
+}
+
+/* PERUBAHAN UTAMA UNTUK STYLING HASIL PREDIKSI (Font Hitam, Tanpa Background) */
+.result-positive {
+    font-weight: 700;
+    color: #C03308;
+    /* background-color dihapus */
+}
+
+.result-negative {
+    font-weight: 700;
+    color: #83682A;
+    /* background-color dihapus */
+}
+
+/* --- 6. Styling DataTables (Jarak & Font Kontrol) --- */
+
+/* Wrapper Utama DataTables */
+div.dataTables_wrapper {
+    padding: 0 !important;
+}
+
+/* PENTING: Menghapus Margin Bawaan DataTables agar padding bekerja */
+div.dataTables_wrapper div.dataTables_length,
+div.dataTables_wrapper div.dataTables_filter,
+div.dataTables_wrapper div.dataTables_info,
+div.dataTables_wrapper div.dataTables_paginate {
+    margin: 0 !important;
+}
+
+/* PENTING: PENGATURAN FONT KONTROL DATATABLES: 12px */
+/* Selector dispesifikkan ke elemen turunan dan menggunakan !important */
+.table-wrapper div.dataTables_wrapper label,
+.table-wrapper div.dataTables_wrapper input[type="search"],
+.table-wrapper div.dataTables_wrapper select,
+.table-wrapper div.dataTables_wrapper div.dataTables_info,
+.table-wrapper div.dataTables_wrapper div.dataTables_paginate {
+    font-size: 12px !important; /* FONT KONTROL: 12px (LEBIH KECIL DARI DATA TABEL) */
+    font-weight: 400 !important;
+    color: #333 !important;
+}
+
+/* Menargetkan input Cari: */
+.table-wrapper input[type="search"] {
+    padding: 4px 6px; 
+}
+
+
+/* REVISI JARAK: Menggunakan padding pada wrapper untuk memaksa ruang kosong */
+
+/* "Tampilkan X entri" - Memberi jarak Bawah ke Cari */
+.table-wrapper div.dataTables_wrapper div.dataTables_length {
+    padding-bottom: 15px !important;
+}
+
+/* "Cari:" - Memberi jarak Atas dan Bawah ke Tabel */
+.table-wrapper div.dataTables_wrapper div.dataTables_filter {
+    padding-top: 15px !important;
+    padding-bottom: 25px !important; /* Jarak JAUH ke Header Tabel */
+}
+
+/* "Menampilkan X sampai Y dari Z entri" - Memberi jarak Atas dari Tabel */
+.table-wrapper div.dataTables_wrapper div.dataTables_info {
+    padding-top: 25px !important; /* Jarak JAUH dari Tabel */
+    padding-bottom: 50px !important; 
+    padding-left: 10px;
+    color: #555;
+}
+
+/* Pagination Wrapper */
+.table-wrapper div.dataTables_wrapper div.dataTables_paginate {
+    padding-top: 0 !important;
+    margin-top: 0 !important;
+    text-align: center;
+    padding-right: 10px;
+}
+
+/* Pagination Tombol - Memastikan font 12px */
+.table-wrapper div.dataTables_wrapper div.dataTables_paginate a.paginate_button,
+.table-wrapper div.dataTables_wrapper div.dataTables_paginate span .paginate_button {
+    font-size: 12px !important;
+    font-weight: 600;
+    padding: 5px 10px;
+    margin: 0 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: white;
+}
+/* Styling tombol aktif */
+.table-wrapper div.dataTables_wrapper div.dataTables_paginate span .paginate_button.current {
+    background-color: #006666;
+    color: white !important;
+    border-color: #006666;
+}
+
+/* HOVER BARU: Tampilkan & Export Excel */
+.btn-primary:hover, .btn-export:hover {
+    background-color: #004d4d; /* Warna hover: 004d4d */
+}

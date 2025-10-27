@@ -1,0 +1,338 @@
+/* Styling dasar untuk semua elemen, mereset padding dan margin */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #EDF8F5;
+    color: #333;
+}
+
+/* Tombol "Kembali" di pojok kiri atas */
+.back-link {
+    color: #006666;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 0.2s ease;
+    position: absolute;
+    top: 30px;
+    left: 20px;
+}
+
+.back-link:hover {
+    color: #004d4d;
+}
+
+/* Wadah untuk logo dan judul formulir */
+.header-tanpa-login-new {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    /* PENYESUAIAN: Margin Top yang cukup besar */
+    margin-top: 50px; 
+    /* PENYESUAIAN: Kurangi margin bottom */
+    margin-bottom: 20px; 
+}
+
+/* Wadah logo di tengah */
+.logo-container {
+    margin-top: 0;
+    margin-bottom: 5px; 
+}
+
+/* 1. Gambar Simbol (.logo-form-main) */
+.logo-form-main {
+    width: 110px !important; 
+    height: auto;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: -40px;
+    margin-bottom: -5px; 
+}
+
+/* 2. Teks Utama SISKA (.text-form-main) */
+.text-form-main {
+    font-family: 'Inter', sans-serif; 
+    font-size: 30px; 
+    font-weight: 700;
+    color: #006666;
+    margin: 0 0 5px 0;
+    text-align: center;
+}
+
+/* 3. Tagline (.text-form-tagline) */
+.text-form-tagline {
+    font-family: 'Inter', sans-serif;
+    font-size: 10px; 
+    font-weight: 700; 
+    color: #006666;
+    margin: -5px 0 20px 0; 
+    text-align: center;
+    line-height: 1.4;
+    margin-bottom: 5px;
+}
+
+/* Judul formulir */
+.detection-title-group {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.detection-title-main {
+    color: #92A337;
+    font-size: 43px;
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+.detection-title-sub {
+    color: #92A337;
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+/* Kotak putih formulir */
+.form-container {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    max-width: 820px;
+    margin: 0 auto;
+    /* PENYESUAIAN KRUSIAL: Tambahkan margin-top untuk mendorong formulir ke bawah */
+    margin-top: 20px; 
+    margin-bottom: 50px;
+}
+
+/* Wadah untuk setiap pertanyaan */
+.form-group {
+    margin-bottom: 25px; 
+}
+
+/* Label pertanyaan */
+.form-group label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: 500; 
+    color: #000000;
+}
+
+.form-text.text-muted {
+    font-size: 12px;
+    color: #6c757d;
+    display: block;
+    margin-top: -5px; 
+    margin-bottom: 10px;
+}
+.text-muted-small {
+    font-size: 12px;
+    color: #6c757d;
+    font-weight: 400;
+}
+
+
+/* Kolom input angka/teks */
+.form-group input[type="number"],
+.form-group input[type="text"] {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 15px;
+    background-color: #EFEFEF;
+    font-family: 'Inter', sans-serif;
+    color: #000000;
+    font-size: 13px;
+    -webkit-appearance: none; 
+    -moz-appearance: none;
+    appearance: none;
+    transition: background-color 0.2s ease;
+}
+
+.form-group input[type="number"]:focus,
+.form-group input[type="text"]:focus {
+    outline: none; 
+    box-shadow: 0 0 0 2px #92A337; 
+}
+
+/* === GAYA RADIO BUTTON (SIMETRI DAN INTERAKSI) === */
+
+/* Wadah untuk pilihan radio button */
+.input-radio-group {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap; 
+}
+
+/* Gaya untuk setiap tombol pilihan */
+.radio-label {
+    flex-grow: 1; 
+    text-align: center; 
+    cursor: pointer;
+    background-color: #EFEFEF;
+    padding: 10px 20px;
+    border-radius: 15px;
+    transition: background-color 0.2s ease, box-shadow 0.2s ease; 
+    color: #000000;
+    font-size: 13px;
+    border: 1px solid transparent; 
+}
+
+/* Menyembunyikan input radio asli */
+.radio-label input[type="radio"] {
+    display: none;
+}
+
+/* Gaya untuk tombol pilihan yang sedang aktif (dipilih) */
+.radio-label.active {
+    background-color: #C0D8DB;
+    border: 1px solid #006666; 
+}
+
+/* --- KUSTOMISASI UNTUK GRUP DENGAN 2 OPSI --- */
+.two-options-group .radio-label {
+    flex-grow: 1; 
+    max-width: 50%;
+}
+
+/* --- KUSTOMISASI UNTUK GRUP DENGAN 3 OPSI --- */
+.three-options-group .radio-label {
+    flex-grow: 1; 
+    max-width: 33.33%;
+}
+
+/* --- KUSTOMISASI UNTUK GRUP KB --- */
+.kb-group {
+    gap: 10px; 
+}
+.kb-item {
+    flex-basis: calc(25% - 8px); 
+    max-width: calc(25% - 8px);
+    flex-grow: 0; 
+    margin-bottom: 10px; 
+    padding: 10px 5px; 
+}
+
+
+/* Tombol "MULAI PREDIKSI" */
+.submit-button {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    background-color: #006666;
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 16px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    margin-top: 10px;
+}
+
+.submit-button:hover {
+    background-color: #004d4d;
+}
+
+/* ================================================= */
+/* === MEDIA QUERIES KHUSUS FORMULIR TANPA LOGIN (max-width: 650px) === */
+/* ================================================= */
+
+@media (max-width: 650px) {
+    
+    /* 1. PERBAIKAN HEADER TANPA LOGIN (Logo SISKA/Kemenkes) */
+    .header-tanpa-login-new {
+        /* Kurangi margin-top agar tidak terlalu jauh ke bawah */
+        margin-top: 30px; 
+        margin-bottom: 10px; 
+    }
+
+    .logo-form-main {
+        /* Kecilkan ukuran logo di tampilan HP */
+        width: 80px !important; 
+        height: auto;
+        margin-top: -20px; 
+        margin-bottom: 0;
+    }
+
+    .text-form-main {
+        font-size: 24px; 
+        margin-bottom: 2px;
+    }
+    
+    .text-form-tagline {
+        font-size: 9px; 
+        margin-bottom: 15px;
+    }
+    
+    .back-link {
+        top: 15px; /* Pindahkan tombol Kembali lebih ke atas di HP */
+        left: 10px;
+        font-size: 12px;
+    }
+    
+    /* 2. PERBAIKAN UKURAN JUDUL FORMULIR */
+    .detection-title-main {
+        font-size: 25px; 
+    }
+
+    .detection-title-sub {
+        font-size: 20px; 
+    }
+    
+    /* 3. PERBAIKAN TATA LETAK FORMULIR (Memaksa Susunan Vertikal 100% untuk SEMUA Tombol) */
+    
+    body {
+        padding-left: 20px !important;
+        padding-right: 20px !important;
+        /* Pertahankan padding-top yang sudah diset */
+        padding-top: 15px !important; 
+    }
+
+    .form-container {
+        padding: 20px 0 auto !important; 
+        margin-top: 15px; /* Kurangi jarak atas agar lebih rapat ke judul */
+    }
+
+    /* KUNCI PENTING: Memaksa semua grup tombol menjadi blok vertikal */
+    .input-radio-group {
+        display: block !important; 
+    }
+
+    /* Gaya dasar untuk setiap tombol (radio-label) di HP */
+    .radio-label {
+        width: 100% !important; /* MEMAKSA LEBAR 100% */
+        display: block !important; /* MEMAKSA MENYUSUN KE BAWAH */
+        margin-bottom: 10px !important; 
+        max-width: 100% !important; 
+        /* Hapus semua aturan flex yang mengganggu */
+        flex-grow: 0 !important;
+        flex-basis: auto !important;
+    }
+
+    /* Mengalahkan aturan flexbox horizontal khusus untuk grup 2 dan 3 opsi */
+    .two-options-group .radio-label, 
+    .three-options-group .radio-label {
+        width: 100% !important;
+        max-width: 100% !important;
+        flex-basis: 100% !important;
+    }
+    
+    /* Aturan untuk tombol KB (Membuat 1 kolom vertikal) */
+    .kb-item {
+        width: 100% !important; 
+        display: block !important;
+        margin-bottom: 10px !important;
+    }
+    
+    .form-group {
+        margin-bottom: 20px;
+    }
+}

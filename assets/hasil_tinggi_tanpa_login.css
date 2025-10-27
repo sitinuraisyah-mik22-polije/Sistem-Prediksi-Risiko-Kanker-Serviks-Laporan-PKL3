@@ -1,0 +1,344 @@
+/* Styling dasar untuk semua elemen, mereset padding dan margin */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #EDF8F5;
+    color: #333;
+}
+
+/* Tombol "Kembali" di pojok kiri atas */
+.back-link {
+    color: #006666;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 0.2s ease;
+    position: absolute;
+    top: 30px;
+    left: 20px;
+}
+
+.back-link:hover {
+    color: #004d4d;
+}
+
+/* Wadah utama konten */
+.main-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center; 
+}
+
+/* --- BAGIAN HEADER TANPA LOGIN (TIDAK BERUBAH) --- */
+.header-tanpa-login-new {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-top: 50px;
+    margin-bottom: 0px; 
+}
+
+.logo-form-main {
+    width: 110px !important; 
+    height: auto;
+    display: block;
+    margin-top: -40px;
+    margin-bottom: -5px;
+}
+
+.text-form-main {
+    font-size: 30px; 
+    font-weight: 700;
+    color: #006666;
+    margin: 0 0 5px 0;
+}
+
+.text-form-tagline {
+    font-size: 10px; 
+    font-weight: 700; 
+    color: #006666;
+    margin: -5px 0 20px 0; 
+    line-height: 1.4;
+}
+/* -------------------------------------------------- */
+
+
+/* Judul utama hasil prediksi */
+.result-title {
+    color: #92A337;
+    font-size: 40px;
+    font-weight: 600;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* Kotak hasil prediksi (kotak putih) */
+.result-box {
+    background-color: #ffffff;
+    padding: 20px 50px 50px 50px;
+    border-radius: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    max-width: 1000px;
+    margin: 20px auto;
+    text-align: center;
+}
+
+/* Wadah untuk ikon hasil */
+.result-icon-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+/* Ukuran ikon */
+.result-icon {
+    width: 100px;
+    height: 100px;
+}
+
+/* Label prediksi untuk risiko tinggi */
+.prediction-label-high {
+    font-size: 24px;
+    font-weight: 700;
+    color: #C03308; /* Merah Marun/Tua */
+    margin-bottom: 20px;
+}
+
+/* Kotak saran untuk risiko tinggi (background yang lembut) */
+.advice-box-high {
+    background-color: #FFF0F0; /* Merah Muda Sangat Pucat */
+    color: #000000;
+    padding: 30px 40px; /* Kurangi padding agar lebih ringkas */
+    border-radius: 10px;
+    border: 1px solid #FFCCCC; /* Border yang sedikit lebih gelap */
+    margin: 20px auto;
+    max-width: 1000px;
+    text-align: center; /* Teks di dalam box rata kiri */
+}
+
+/* Teks saran umum */
+.advice-text {
+    font-size: 16px;
+    line-height: 1.3;
+    margin-bottom: 15px; /* Jarak antar paragraf */
+}
+
+/* Judul Aksi Penting (Tindakan Lanjutan Medis) */
+.action-title {
+    font-weight: 700;
+    color: #C03308; /* Warna merah agar menonjol */
+    font-size: 18px;
+    margin-top: 20px;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #FFCCCC;
+    padding-bottom: 5px;
+    display: inline-block; /* Agar border_bottom hanya selebar teks */
+}
+
+/* Paragraf pembuka peringatan */
+.warning-intro {
+    text-align: center;
+    font-weight: 700;
+    color: #C03308;
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+/* List di dalam kotak saran risiko tinggi */
+.advice-box-high ul {
+    margin: 10px 0; 
+    padding-left: 20px; 
+    text-align: left; 
+}
+
+.advice-box-high ul li {
+    margin-bottom: 12px; 
+    line-height: 1.3; 
+    font-size: 15px;
+}
+
+/* Catatan penutup (Jangan Panik) */
+.closing-note {
+    color: #000;
+    margin-top: 20px;
+    border-top: 1px dashed #DDD;
+    padding-top: 15px;
+    font-size: 13px;
+}
+
+
+/* Styling untuk Teks Disclaimer di Bawah Kotak Hasil */
+.disclaimer-text-result {
+    margin-top: 30px;
+    padding: -10px;
+    font-size: 10px;
+    color: #6c757d; 
+    text-align: center;
+    border-top: 1px solid #eee; 
+    padding-top: 15px;
+    line-height: 1.5;
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Styling untuk bagian promo daftar akun */
+.register-promo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 50px;
+}
+
+.register-promo p {
+    font-size: 16px;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.register-button {
+    background-color: #006666;
+    color: #ffffff;
+    padding: 12px 24px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background-color 0.2s ease;
+}
+
+.register-button:hover {
+    background-color: #004d4d;
+}
+
+/* ================================================= */
+/* === MEDIA QUERIES UNTUK TAMPILAN PONSEL (max-width: 650px) === */
+/* === KHUSUS HALAMAN HASIL PREDIKSI RISIKO TINGGI TANPA LOGIN (FINAL MUTLAK) === */
+/* ================================================= */
+
+@media (max-width: 650px) {
+    
+    /* 0. PADDING TEPI DAN WADAH */
+    html body {
+        /* PADDING TEPI 20px (Sumber lebar tepi) */
+        padding-left: 20px !important; 
+        padding-right: 20px !important;
+    }
+    body {
+        padding-top: 15px !important; 
+    }
+    
+    .main-content {
+        /* KUNCI LEBAR: HILANGKAN padding horizontal agar tidak menumpuk dengan padding body! */
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+        width: 100% !important; 
+    }
+
+    /* 1. PERBAIKAN HEADER TANPA LOGIN */
+    .back-link {
+        top: 15px !important; left: 10px !important; font-size: 12px !important;
+    }
+    .header-tanpa-login-new {
+        margin-top: 30px !important; margin-bottom: 10px !important; padding-top: 0 !important; 
+    }
+    .logo-form-main {
+        width: 80px !important; margin-top: -20px !important; margin-bottom: 5px !important; 
+    }
+    .text-form-main {
+        font-size: 24px !important; margin-bottom: 2px !important;
+    }
+    .text-form-tagline {
+        font-size: 9px !important; margin-bottom: 15px !important; 
+    }
+
+    /* 2. PERBAIKAN JUDUL HALAMAN HASIL */
+    .result-title {
+        font-size: 28px !important; margin-top: 10px !important; margin-bottom: 15px !important;
+    }
+    
+    /* 3. PERBAIKAN KOTAK HASIL (RESULT BOX - KOTAK PUTIH) */
+    .result-box {
+        /* KUNCI LEBAR: 100% dari .main-content (yang sekarang sudah 100% body) */
+        width: 100% !important; 
+        max-width: 100% !important;
+        
+        /* Padding internal disamakan */
+        padding: 15px 15px 30px 15px !important; 
+        margin: 0 auto 20px auto !important;
+        border-radius: 15px !important;
+    }
+
+    .result-icon {
+        width: 70px !important; height: 70px !important;
+    }
+    .result-icon-container {
+        margin-bottom: 20px !important; margin-top: 1px !important;
+    }
+    .prediction-label-high { 
+        font-size: 19px !important; margin-bottom: 15px !important; margin-top: -10px !important; 
+    }
+
+    /* 4. PERBAIKAN KOTAK SARAN (ADVICE BOX - KOTAK PINK) */
+    .advice-box-high { 
+        /* KUNCI LEBAR: 100% */
+        width: 100% !important;
+        max-width: 100% !important; 
+        
+        /* Padding internal disamakan */
+        padding: 15px !important; 
+        margin: 15px auto !important;
+        text-align: left !important; 
+    }
+    
+    .warning-intro {
+        font-size: 16px !important; margin-bottom: 15px !important; text-align: center !important; 
+    }
+    .action-title { 
+        font-size: 16px !important; margin-top: 15px !important; margin-bottom: 10px !important; text-align: center !important; 
+        padding-bottom: 5px !important;
+        border-bottom: 1px solid #FFCCCC !important; 
+    }
+    .advice-text {
+        font-size: 12px !important; line-height: 1.5 !important; margin-bottom: 10px !important;
+    }
+    .advice-textt {
+        font-size: 12px !important; line-height: 1.5 !important; margin-bottom: 10px !important;
+    }
+
+    .advice-box-high ul {
+        padding-left: 20px !important; text-align: left !important; 
+    }
+    .advice-box-high ul li {
+        margin-bottom: 10px !important; font-size: 13px !important;
+    }
+    .closing-note { 
+        font-size: 10px !important; padding-top: 10px !important; margin-top: 15px !important; text-align: center !important;
+    }
+    
+    .closingg-note { 
+        font-size: 14px !important; padding-top: 10px !important; margin-top: 15px !important; text-align: center !important;
+    }
+
+    /* 5. PERBAIKAN DISCLAIMER & PROMO */
+    .disclaimer-text-result {
+        margin-top: 15px !important; font-size: 7px !important; padding-top: 10px !important; margin-bottom: 20px !important;
+    }
+    .register-promo {
+        margin-top: 20px !important; margin-bottom: 30px !important;
+    }
+    .register-promo p {
+        font-size: 14px !important;
+    }
+    .register-button {
+        padding: 10px 20px !important; font-size: 14px !important;
+    }
+}

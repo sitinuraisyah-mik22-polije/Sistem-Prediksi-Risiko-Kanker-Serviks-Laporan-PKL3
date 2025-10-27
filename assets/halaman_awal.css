@@ -1,0 +1,274 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #EDF8F5;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    position: relative;
+}
+
+/* Mengunci posisi logo di pojok kiri atas */
+.logo-header {
+    position: absolute;
+    top: 30px;
+    left: 30px;
+}
+
+.logo-top-small {
+    width: 150px !important; /* INI SANGAT KUAT */
+    height: auto;
+    display: block;
+}
+
+.landing-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    max-width: 500px;
+    width: 100%;
+}
+
+.main-logo-container {
+    margin-bottom: 20px;
+}
+
+/* --- GAYA UNTUK SIPEKAN TEKS DAN TAGLINE --- */
+
+/* Gaya untuk gambar simbol (logoku.png) */
+.logo-shield {
+    width: 110px !important; /* Gunakan nilai ini */
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    margin-bottom: -3px; 
+}
+
+/* Mengganti fungsi dari .logo-siska-text yang lama */
+.logo-text-main {
+    /* Menggunakan font yang sudah Anda definisikan di body */
+    font-family: 'Inter', sans-serif; 
+    font-size: 25px; /* Ukuran besar untuk menonjol */
+    font-weight: 800; /* Tebal */
+    color: #00796B; /* Warna hijau yang konsisten dengan desain SIPEKAN */
+    margin: 0;
+    text-align: center;
+}
+
+/* Teks Tagline: Masa Depan Sehat, Dimulai Hari Ini */
+.logo-text-tagline {
+    font-family: 'Inter', sans-serif;
+    font-size: 10px; /* Ukuran yang lebih kecil */
+    font-weight: 800; /* Cukup tebal */
+    color: #00796B; /* Gunakan warna utama atau warna gelap #333 */
+    margin: 5px 0 0 0; /* Jarak dari teks utama SIPEKAN */
+    text-align: center;
+    margin-top: -2px;
+    margin-bottom: 17px;
+}
+
+.tagline {
+    font-size: 35px;
+    font-weight: 700;
+    color: #92A337;
+    margin-bottom: 5px;
+}
+
+.system-title {
+    font-size: 25px;
+    font-weight: 700;
+    color: #92A337;   /* ✅ diganti dari #333 ke hijau */
+    line-height: 1.3;
+    margin-bottom: 30px;
+}
+
+
+.button-group {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+}
+
+.btn {
+    text-decoration: none;
+    padding: 18px;
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 16px;
+    text-align: center;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.btn-primary {
+    background-color: #006666;
+    color: #ffffff;
+}
+
+.btn-primary:hover {
+    background-color: #004d4d;
+    transform: translateY(-2px);
+}
+
+.btn-secondary {
+    background-color: #006666;
+    color: #ffffff;
+}
+
+.btn-secondary:hover {
+    background-color: #004d4d;
+    transform: translateY(-2px);
+}
+
+/* ================================================= */
+/* === MEDIA QUERIES UNTUK TAMPILAN PONSEL (max-width: 650px) === */
+/* ================================================= */
+
+@media (max-width: 650px) {
+    
+    /* 0. PADDING BADAN */
+    body {
+        /* Hapus display flex centering untuk body di mobile
+           agar konten utama bisa memanjang. */
+        display: block !important; 
+        min-height: auto !important;
+        padding-top: 20px; /* Tambahkan sedikit padding atas untuk ruang */
+        padding-bottom: 20px;
+    }
+
+    /* KONTEN UTAMA (Container) */
+    .landing-content {
+        /* Hilangkan batas lebar */
+        max-width: 100% !important; 
+        width: 100% !important;
+        
+        /* PENTING: PADDINg horizontal dikurangi/dihapus agar konten lebih lebar */
+        padding-left: 15px !important;
+        padding-right: 15px !important;
+        margin: 0 auto; /* Tengah-kan kembali */
+    }
+
+    /* 1. LOGO POJOK KIRI ATAS */
+    .logo-header {
+        top: 30px !important;
+        left: 30px !important;
+    }
+    .logo-top-small {
+        /* Logonya dikecilkan di HP */
+        width: 90px !important;
+    }
+    
+    /* 2. LOGO UTAMA DAN TEKS */
+    .logo-shield {
+        /* Ukuran logo di tengah dikecilkan */
+        margin-top: 60px !important;
+        width: 100px !important;
+        margin-bottom: 0 !important;
+    }
+
+    .logo-text-main {
+        /* Ukuran teks SIPEKAN dikecilkan */
+        font-size: 28px !important;
+    }
+
+    .logo-text-tagline {
+        /* Ukuran tagline dikecilkan */
+        font-size: 10px !important;
+        margin-bottom: 20px !important;
+    }
+    
+    .tagline {
+        /* Judul utama dikecilkan */
+        font-size: 29px !important;
+    }
+    
+    .system-title {
+        /* Sub-judul dikecilkan */
+        font-size: 25px !important;
+        margin-bottom: 25px !important;
+    }
+
+/* 3. TOMBOL (Membatasi lebar tombol agar tidak terlalu panjang) */
+    .button-group {
+        gap: 10px; 
+        /* KUNCI LEBAR: Batasi lebar maksimal button-group */
+        max-width: 350px; /* Contoh: Set lebar tetap (misalnya 280px) */
+        width: 90%; /* Pastikan masih responsif jika layarnya sangat kecil */
+        margin: 0 auto; /* Pastikan group ini tetap di tengah */
+    }
+
+    .btn {
+        /* Hapus width: 100% jika ada di CSS umum. 
+           Di Media Query ini, kita biarkan tombol mengikuti lebar max-width dari .button-group */
+        width: 100%; /* Tetap 100% dari parent-nya (.button-group) */
+        padding: 15px 10px !important; /* Membuat tombol lebih ramping */
+        font-size: 14px !important; 
+        border-radius: 40px !important; 
+    }
+}
+
+/* ================================================= */
+/* === GAYA UNTUK ELEMEN TAMBAHAN (Instruksi & Kotak Deskripsi) === */
+/* ================================================= */
+
+/* Styling untuk Teks Instruksi */
+.instruction-text {
+    font-size: 0.6em; /* Ukuran tulisan sangat kecil */
+    font-weight: 600;
+    color: #5c5b5b; /* Warna hijau yang sama dengan logo SISKA */
+    margin-top: 10px; /* Jarak dari tombol di atasnya */
+    margin-bottom: 25px; /* Jarak ke kotak di bawahnya */
+    text-align: center;
+}
+
+/* Styling untuk Kotak Deskripsi */
+.description-box {
+    margin-top: 20px !important;
+    margin: 0 auto; /* Tengah-kan kotak */
+    padding: 15px;
+    background-color: #D4EEE9; /* Warna latar belakang hijau muda */
+    border-radius: 15px;
+    font-size: 0.7em;
+    font-weight: 400;
+    color: #0c6d6d; /* Warna teks gelap */
+    line-height: 1.5;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05); /* Bayangan halus */
+}
+
+/* ================================================= */
+/* === Penyesuaian Media Query untuk Elemen Baru === */
+/* ================================================= */
+
+@media (max-width: 650px) {
+    
+    /* PENYESUAIAN PADA TOMBOL AGAR ADA JALAN KE TEKS INSTRUKSI */
+    .button-group {
+        margin-top: 5px; /* Tambahkan ruang di atas tombol */
+    }
+    
+    /* TEKS INSTRUKSI */
+    .instruction-text {
+        margin-top: 10px !important;
+        margin-bottom: 35px !important;
+        font-size: 0.5em;
+    }
+
+    /* KOTAK DESKRIPSI */
+    .description-box {
+        width: 100% !important; /* Gunakan lebar penuh di mobile */
+        padding: 15px !important;
+        font-size: 0.7em;
+    }
+}
